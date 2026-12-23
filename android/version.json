@@ -1,7 +1,7 @@
 {
- "versionCode": 4,
- "versionName": "2.2",
- "sha256": "d2c7acaaae26d22e4b0638b1c80635a572f9483db21c6393b3a1a7669064e347",
- "notes": "Встроенное обновление: новые версии ставятся сами.",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.2.apk"
+ "versionCode": 5,
+ "versionName": "2.3",
+ "sha256": "b0f5ffaa18e563b56911d917d3307750a2ba5f5a4f835d4f068dd797f4e29d36",
+ "notes": "Кнопка «Отменить» после каждого нажатия и история изменений во вкладке «Каза»",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.3.apk"
 }
