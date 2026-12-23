@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E1215">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Намаз">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<title>Намаз</title>
+<style>
+:root{--bg:#0E1215;--band:#12171B;--card:#161B20;--card2:#1D242B;--ink:#E9EDF0;--mute:#8A96A0;--line:#27303A;--on:#3FA98C;--late:#D6A243;--miss:#CF5A5F;--auto:#8E4A50;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",Roboto,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+#main{padding:env(safe-area-inset-top) 0 calc(72px + env(safe-area-inset-bottom))}
+#app{max-width:640px;margin:0 auto;padding:0 14px}
+header{padding:20px 6px 8px}
+h1{font-size:26px;margin:0;font-weight:600}
+h3{font-size:18px;margin:0 0 6px;font-weight:600}
+p{margin:2px 0}
+section{background:var(--card);border-radius:14px;padding:16px;margin-top:12px}
+.row{display:flex;align-items:center;gap:10px}.grow{flex:1}.center{text-align:center}.pad{padding:40px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mute{color:var(--mute)}.sm{font-size:13px}.b{font-weight:600;margin-top:12px}.acc{color:var(--on)}.warn{color:var(--late)}
+.cap{font-size:12px;color:var(--mute)}
+.big{font-size:32px;font-weight:300;line-height:1.1}.huge{font-size:52px;font-weight:300;line-height:1.05;display:block}.mid{font-size:26px;font-weight:300}
+.num{width:28px;text-align:center}
+button,select,input{font:inherit;color:var(--ink);background:var(--card2);border:0;border-radius:10px;min-height:44px;padding:0 12px}
+button{cursor:pointer;font-size:14px;font-weight:500}
+button:disabled{opacity:.3}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--on);outline-offset:2px}
+input{width:100%;font-size:16px;border:1px solid var(--line);background:var(--bg)}
+input[type=checkbox]{width:22px;min-height:22px}
+select{font-size:15px}
+.link{background:none;color:var(--on);padding:0 4px}
+.nav{width:46px}
+.wide{width:100%;margin-top:12px}
+.sq{min-width:46px;padding:0 8px}
+.ch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.ch:has(> :nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}
+.ch button{background:transparent;border:1px solid var(--line);color:var(--mute);font-size:13px;padding:0 4px}
+.ch button.sel{color:#fff;border-color:transparent}
+.ch .on.sel,.on.sel{background:var(--on);color:#fff}.ch .late.sel{background:var(--late)}.ch .miss.sel{background:var(--miss)}
+.pr{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--line);display:inline-block}
+.dot.on{background:var(--on)}.dot.late{background:var(--late)}.dot.miss{background:var(--miss)}.dot.auto{background:var(--auto)}
+.ont{color:var(--on)}.latet{color:var(--late)}.misst{color:var(--miss)}.autot{color:#C57A80}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--on);border-radius:3px}
+.grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}.grid5 label{font-size:12px;color:var(--mute)}
+#tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--band);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+#tabs button{flex:1;background:none;border-radius:0;color:var(--mute);min-height:60px;border-top:2px solid transparent;font-size:13px}
+#tabs .cur{color:var(--ink);border-top-color:var(--on)}
+#loginbox{max-width:420px;margin:0 auto;padding:calc(48px + env(safe-area-inset-top)) 20px 20px}
+#loginbox form{display:grid;gap:10px;margin-top:20px}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(80px + env(safe-area-inset-bottom));background:var(--card2);padding:12px 14px;border-radius:10px;text-align:center}
+@media(max-width:380px){.ch button{font-size:12px}.big{font-size:28px}}
+</style>
+</head>
+<body>
+<div id="loginbox">
+  <h1>Намаз</h1>
+  <p class="mute">Войдите тем же аккаунтом, что и в Android-приложении, чтобы отметки сходились.</p>
+  <form id="login">
+    <input id="email" type="email" autocomplete="username" placeholder="Почта" required>
+    <input id="pw" type="password" autocomplete="current-password" placeholder="Пароль (не меньше 6 символов)" required minlength="6">
+    <button type="submit" id="signin" class="on sel">Войти</button>
+    <button type="submit" id="create">Создать аккаунт</button>
+    <p id="lerr" class="mute sm"></p>
+  </form>
+  <p class="mute sm" style="margin-top:24px">На iPhone: откройте эту страницу в Safari, нажмите «Поделиться» и «На экран Домой».</p>
+</div>
+<div id="main" hidden><div id="app"></div><nav id="tabs"></nav></div>
+<div id="toast" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
