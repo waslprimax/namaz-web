@@ -56,7 +56,7 @@ select{font-size:15px}
 #tabs .cur{color:var(--ink);border-top-color:var(--on)}
 #loginbox{max-width:420px;margin:0 auto;padding:calc(48px + env(safe-area-inset-top)) 20px 20px}
 #loginbox form{display:grid;gap:10px;margin-top:20px}
-#toast{position:fixed;left:16px;right:16px;bottom:calc(80px + env(safe-area-inset-bottom));background:var(--card2);padding:12px 14px;border-radius:10px;text-align:center}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(80px + env(safe-area-inset-bottom));background:var(--card2);padding:6px 6px 6px 14px;border-radius:10px;display:flex;align-items:center;gap:8px;justify-content:space-between;min-height:48px}#toast[hidden]{display:none}
 @media(max-width:380px){.ch button{font-size:12px}.big{font-size:28px}}
 </style>
 </head>
