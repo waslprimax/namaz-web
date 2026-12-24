@@ -1,7 +1,7 @@
 {
- "versionCode": 6,
- "versionName": "2.4",
- "sha256": "be1ea7ff7a517b2b48156b7c0d70ae3f1243f6d675a5a6041723ec4c1b876976",
- "notes": "Узбекские названия: Бомдод, Пешин, Аср, Шом, Хуфтон. Время для ОАЭ сверено с официальным.",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.4.apk"
+ "versionCode": 7,
+ "versionName": "2.5",
+ "sha256": "024e1ed14aa28d35fc8c6dda9df39fadcbb3f28e760772f0a1a5a10e0b74764c",
+ "notes": "Календарь недели внизу «Сегодня»: нажмите на день и отметьте его намазы, в том числе «восполнен». В настройках видно дату установки версии.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.5.apk"
 }
