@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "2.3",
- "sha256": "b0f5ffaa18e563b56911d917d3307750a2ba5f5a4f835d4f068dd797f4e29d36",
- "notes": "Кнопка «Отменить» после каждого нажатия и история изменений во вкладке «Каза»",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.3.apk"
+ "versionCode": 6,
+ "versionName": "2.4",
+ "sha256": "be1ea7ff7a517b2b48156b7c0d70ae3f1243f6d675a5a6041723ec4c1b876976",
+ "notes": "Узбекские названия: Бомдод, Пешин, Аср, Шом, Хуфтон. Время для ОАЭ сверено с официальным.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.4.apk"
 }
