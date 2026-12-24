@@ -13,7 +13,7 @@
 <link rel="icon" href="icon-192.png">
 <title>Намаз</title>
 <style>
-:root{--bg:#0E1215;--band:#12171B;--card:#161B20;--card2:#1D242B;--ink:#E9EDF0;--mute:#8A96A0;--line:#27303A;--on:#3FA98C;--late:#D6A243;--miss:#CF5A5F;--auto:#8E4A50;color-scheme:dark}
+:root{--bg:#0E1215;--band:#12171B;--card:#161B20;--card2:#1D242B;--ink:#E9EDF0;--mute:#8A96A0;--line:#27303A;--on:#3FA98C;--late:#D6A243;--miss:#CF5A5F;--auto:#8E4A50;--kaza:#5B8DB8;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",Roboto,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
 #main{padding:env(safe-area-inset-top) 0 calc(72px + env(safe-area-inset-bottom))}
@@ -47,7 +47,11 @@ select{font-size:15px}
 .ch .on.sel,.on.sel{background:var(--on);color:#fff}.ch .late.sel{background:var(--late)}.ch .miss.sel{background:var(--miss)}
 .pr{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--line);display:inline-block}
-.dot.on{background:var(--on)}.dot.late{background:var(--late)}.dot.miss{background:var(--miss)}.dot.auto{background:var(--auto)}
+.dot.on{background:var(--on)}.dot.late{background:var(--late)}.dot.miss{background:var(--miss)}.dot.auto{background:var(--auto)}.dot.kaza{background:var(--kaza)}.lg .dot{width:8px;height:8px;margin:0 2px 0 8px}.lg .dot:first-child{margin-left:0}
+.wk{display:grid;grid-template-columns:64px repeat(7,1fr);gap:4px;margin-top:10px;align-items:center}
+.wk .wh{background:none;color:var(--mute);font-size:11px;padding:4px 0;line-height:1.3}.wk .wh.cur{color:var(--on);font-weight:700}
+.wc{height:28px;border-radius:6px;background:var(--line);padding:0;border:2px solid transparent}.wc.on{background:var(--on)}.wc.late{background:var(--late)}.wc.miss{background:var(--miss)}.wc.auto{background:var(--auto)}.wc.kaza{background:var(--kaza)}.wc.cur{border-color:var(--ink)}.wc:disabled,.wh:disabled{opacity:.3}
+.kz{margin-top:6px}.kz.sel{background:var(--kaza);color:#fff}
 .ont{color:var(--on)}.latet{color:var(--late)}.misst{color:var(--miss)}.autot{color:#C57A80}
 .bar{height:6px;border-radius:3px;background:var(--line);margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--on);border-radius:3px}
 .grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}.grid5 label{font-size:12px;color:var(--mute)}
@@ -61,7 +65,8 @@ select{font-size:15px}
 </style>
 </head>
 <body>
-<div id="loginbox">
+<p id="boot" class="mute" style="text-align:center;padding-top:40vh">Загрузка…</p>
+<div id="loginbox" hidden>
   <h1>Намаз</h1>
   <p class="mute">Войдите тем же аккаунтом, что и в Android-приложении, чтобы отметки сходились.</p>
   <form id="login">
