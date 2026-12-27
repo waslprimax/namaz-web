@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "2.6",
- "sha256": "af0ae1d5c197b080283cad59a484195a167882d36e5394fb265a6703ab301985",
- "notes": "Дерево намазов на вкладке «Прогресс»: каждый прочитанный намаз добавляет лист.",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.6.apk"
+ "versionCode": 9,
+ "versionName": "2.7",
+ "sha256": "5c68f6441a5c20e66e1c1611ec215388f4e5c24c289ed85aa1d5c75885639f99",
+ "notes": "Режим для женщин, тасбих утром и вечером, дерево со ступенями: черешня, яблоня, урюк, мажнунтол, терак, чинара.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.7.apk"
 }
