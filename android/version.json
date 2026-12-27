@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "2.9",
- "sha256": "e1d8a0b21a2a54c1d24dca6b48123de018aaff76331f10ba26bdc9e21e28a7e3",
- "notes": "Языки: узбекский, русский, английский (выбор в настройках)",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.9.apk"
+ "versionCode": 12,
+ "versionName": "2.9.1",
+ "sha256": "4d36e70e107d79b5fc0551f515bff7b671a586f26c0e5e3789e2ea5e25f1fa54",
+ "notes": "Названия городов и методов расчёта на выбранном языке",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.9.1.apk"
 }
