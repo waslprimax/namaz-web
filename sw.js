@@ -1,5 +1,5 @@
 // Кэш оболочки, чтобы страница открывалась без интернета. Данные кэширует Firestore.
-const C = 'namaz-v4';
+const C = 'namaz-v5';
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'app.js', 'manifest.json', 'icon-192.png']))));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x))))));
 self.addEventListener('fetch', e => {
