@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "2.5",
- "sha256": "024e1ed14aa28d35fc8c6dda9df39fadcbb3f28e760772f0a1a5a10e0b74764c",
- "notes": "Календарь недели внизу «Сегодня»: нажмите на день и отметьте его намазы, в том числе «восполнен». В настройках видно дату установки версии.",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.5.apk"
+ "versionCode": 8,
+ "versionName": "2.6",
+ "sha256": "af0ae1d5c197b080283cad59a484195a167882d36e5394fb265a6703ab301985",
+ "notes": "Дерево намазов на вкладке «Прогресс»: каждый прочитанный намаз добавляет лист.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.6.apk"
 }
