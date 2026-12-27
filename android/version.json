@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "3.0",
- "sha256": "2a67a09500f2124b0ba0a507ace69b4ac2a436fa6b2412f59da729138173cc11",
- "notes": "Замечает переезд и предлагает сменить город; любое место в мире по координатам",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.0.apk"
+ "versionCode": 14,
+ "versionName": "3.0.1",
+ "sha256": "66f8ba8693e63afef9e75365999fddbe3031353d8cf319ed72ee08e6e84cdc86",
+ "notes": "Координаты «Моего места» округляются до ~1 км",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.0.1.apk"
 }
