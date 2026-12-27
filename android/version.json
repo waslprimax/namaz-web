@@ -1,7 +1,7 @@
 {
- "versionCode": 15,
- "versionName": "3.1",
- "sha256": "30215536bb8715c86cf2068d90034c1d3e53057e610c100170fa9d88b4343473",
- "notes": "Круг дня, календарь месяца, статистика по намазам, кибла, новый вид, виджет на рабочий стол, будильник на Бомдод",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.1.apk"
+ "versionCode": 16,
+ "versionName": "3.2",
+ "sha256": "f72d6a5a1fdbafe7b7437ce466025b1bf7d99ab2de0df452d78b55e65b4c1d5e",
+ "notes": "Цели и достижения, отметка тахаджуда, страницы Корана и выученные суры на дереве",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.2.apk"
 }
