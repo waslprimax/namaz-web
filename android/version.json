@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "2.9.1",
- "sha256": "4d36e70e107d79b5fc0551f515bff7b671a586f26c0e5e3789e2ea5e25f1fa54",
- "notes": "Названия городов и методов расчёта на выбранном языке",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.9.1.apk"
+ "versionCode": 13,
+ "versionName": "3.0",
+ "sha256": "2a67a09500f2124b0ba0a507ace69b4ac2a436fa6b2412f59da729138173cc11",
+ "notes": "Замечает переезд и предлагает сменить город; любое место в мире по координатам",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.0.apk"
 }
