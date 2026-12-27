@@ -1,7 +1,7 @@
 {
- "versionCode": 17,
- "versionName": "3.3",
- "sha256": "d773e6deca34183f4edec4deb724b0813355ea8eb4eb09695b174ea6b7e91e7f",
- "notes": "Личный раздел в настройках: закят под отдельным кодом или отпечатком, записи зашифрованы",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.3.apk"
+ "versionCode": 18,
+ "versionName": "3.4",
+ "sha256": "819d6d60481450ce9f6bc26967de9a79fe8bbcb0894c8d20f89b3dcd4949fad4",
+ "notes": "Новое дерево: картины для каждой ступени, страница «Все ступени дерева»",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.4.apk"
 }
