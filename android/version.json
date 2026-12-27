@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "2.7",
- "sha256": "5c68f6441a5c20e66e1c1611ec215388f4e5c24c289ed85aa1d5c75885639f99",
- "notes": "Режим для женщин, тасбих утром и вечером, дерево со ступенями: черешня, яблоня, урюк, мажнунтол, терак, чинара.",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.7.apk"
+ "versionCode": 10,
+ "versionName": "2.8",
+ "sha256": "cfa57770bd85d2e9b5be20026464348805925aaccef0c7e6a1aea96bd4240f09",
+ "notes": "Суры: арабский текст, транскрипция, переводы на русский и узбекский, аудио с повтором аята.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-2.8.apk"
 }
