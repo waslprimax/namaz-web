@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0E1215">
+<meta name="theme-color" content="#0A0F1E">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -14,7 +14,7 @@
 <title>Намаз</title>
 <style>
 @font-face{font-family:'Amiri Quran';src:url(fonts/amiri-quran-arabic-400-normal.woff2) format('woff2');font-display:swap}
-:root{--bg:#0E1215;--band:#12171B;--card:#161B20;--card2:#1D242B;--ink:#E9EDF0;--mute:#8A96A0;--line:#27303A;--on:#3FA98C;--late:#D6A243;--miss:#CF5A5F;--auto:#8E4A50;--kaza:#5B8DB8;--ex:#7E6B9A;color-scheme:dark}
+:root{--bg:#0A0F1E;--band:#0F1528;--card:#141B30;--card2:#1C2440;--ink:#ECEAE3;--mute:#8B93A8;--line:#283152;--gold:#E8C15A;--on:#3FA98C;--late:#D6A243;--miss:#CF5A5F;--auto:#8E4A50;--kaza:#5B8DB8;--ex:#7E6B9A;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",Roboto,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
 #main{padding:env(safe-area-inset-top) 0 calc(72px + env(safe-area-inset-bottom))}
@@ -68,6 +68,30 @@ select{font-size:15px}
 #loginbox form{display:grid;gap:10px;margin-top:20px}
 #toast{position:fixed;left:16px;right:16px;bottom:calc(80px + env(safe-area-inset-bottom));background:var(--card2);padding:6px 6px 6px 14px;border-radius:10px;display:flex;align-items:center;gap:8px;justify-content:space-between;min-height:48px}#toast[hidden]{display:none}
 @media(max-width:380px){.ch button{font-size:12px}.big{font-size:28px}}
+
+h1,h3,.serif,.big,.huge{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;font-weight:500}
+h1{font-size:30px;letter-spacing:.2px}
+section{border:1px solid rgba(255,255,255,.04);box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.cap{text-transform:uppercase;letter-spacing:1.2px;font-size:11px}
+.link{color:var(--gold)}.gold{color:var(--gold)}
+#tabs .cur{color:var(--gold);border-top-color:var(--gold)}
+.on.sel,.ch .on.sel{background:var(--on)}
+.dayc{background:linear-gradient(160deg,#18213C,#121830)}
+.ring .rs{stroke:var(--line)}.ring .rs.on{stroke:var(--on)}.ring .rs.late{stroke:var(--late)}.ring .rs.miss{stroke:var(--miss)}.ring .rs.kaza{stroke:var(--kaza)}.ring .rs.ex{stroke:var(--ex)}
+.rt1{fill:var(--ink);font:500 30px "Iowan Old Style",Georgia,serif;text-anchor:middle}.rt2{fill:var(--mute);font-size:12px;text-anchor:middle}.rt3{fill:var(--ink);font-size:12px;text-anchor:middle}
+.cnt{display:flex;flex-direction:column;gap:2px;margin-top:8px;font-size:13px;color:var(--mute)}.cnt b{display:inline-block;min-width:18px;font-size:15px}
+.pt{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:14px}
+.ptile{display:flex;flex-direction:column;align-items:center;gap:6px;background:transparent;padding:6px 0;min-height:0}
+.ptile i{width:34px;height:34px;border-radius:9px;background:var(--card2);border:1px solid var(--line)}
+.ptile.on i{background:var(--on);border-color:transparent}.ptile.late i{background:var(--late);border-color:transparent}.ptile.miss i{background:var(--miss);border-color:transparent}.ptile.kaza i{background:var(--kaza);border-color:transparent}.ptile.ex i{background:var(--ex);border-color:transparent}
+.mg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:12px 0 8px;justify-items:center}
+.mc{background:none;padding:0;min-height:0;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:50%}
+.mc.cur{box-shadow:0 0 0 1.5px var(--gold)}.mc:disabled{opacity:.35}.mn{font-size:12px;color:var(--mute)}
+.pp{margin-top:12px}.sbar{display:flex;height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:6px}.sbar i{display:block;height:100%}.sbar .on{background:var(--on)}.sbar .late{background:var(--late)}.sbar .miss{background:var(--miss)}
+.qwrap{position:relative;width:260px;height:260px;margin:10px auto 6px}#dial{transition:transform .15s linear}
+.qd{fill:#10172C;stroke:var(--line);stroke-width:2}.tk{stroke:#4A5478;stroke-width:1.5}.qn{fill:var(--mute);font:600 15px sans-serif;text-anchor:middle}.qn.n{fill:var(--miss)}
+.qa{stroke:var(--gold);stroke-width:3;stroke-linecap:round}.qk{fill:var(--gold)}.qc{fill:var(--gold)}
+.qtop{position:absolute;left:50%;top:-8px;margin-left:-8px;border:8px solid transparent;border-top:12px solid var(--ink)}
 </style>
 </head>
 <body>
