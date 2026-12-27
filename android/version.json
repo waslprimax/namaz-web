@@ -1,7 +1,7 @@
 {
- "versionCode": 16,
- "versionName": "3.2",
- "sha256": "f72d6a5a1fdbafe7b7437ce466025b1bf7d99ab2de0df452d78b55e65b4c1d5e",
- "notes": "Цели и достижения, отметка тахаджуда, страницы Корана и выученные суры на дереве",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.2.apk"
+ "versionCode": 17,
+ "versionName": "3.3",
+ "sha256": "d773e6deca34183f4edec4deb724b0813355ea8eb4eb09695b174ea6b7e91e7f",
+ "notes": "Личный раздел в настройках: закят под отдельным кодом или отпечатком, записи зашифрованы",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.3.apk"
 }
