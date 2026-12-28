@@ -1,7 +1,7 @@
 {
- "versionCode": 19,
- "versionName": "3.5",
- "sha256": "2614a6a0f4f3d169a56d76f1e6525aa0f37b7c054ceaf059318e47ac87f823b2",
- "notes": "Дерево растёт плавнее: 23 картины вместо 9, счёт в намазах",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.5.apk"
+ "versionCode": 20,
+ "versionName": "3.6",
+ "sha256": "c964986e5aab634c9f0a67d4481ee7ec241183584cb128dc3bc5cc464ba4472a",
+ "notes": "Знакомство при входе, оценка намазов до приложения, план восполнения каза",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.6.apk"
 }
