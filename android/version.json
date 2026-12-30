@@ -1,7 +1,7 @@
 {
- "versionCode": 20,
- "versionName": "3.6",
- "sha256": "c964986e5aab634c9f0a67d4481ee7ec241183584cb128dc3bc5cc464ba4472a",
- "notes": "Знакомство при входе, оценка намазов до приложения, план восполнения каза",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.6.apk"
+ "versionCode": 21,
+ "versionName": "3.7",
+ "sha256": "afbd4296b0234455f0c245956c723fa1843fb143b43dc83f23c661eab97d2474",
+ "notes": "Урок заучивания суры по шагам: «Аль-Филь»",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.7.apk"
 }
