@@ -1,7 +1,7 @@
 {
- "versionCode": 21,
- "versionName": "3.7",
- "sha256": "afbd4296b0234455f0c245956c723fa1843fb143b43dc83f23c661eab97d2474",
- "notes": "Урок заучивания суры по шагам: «Аль-Филь»",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.7.apk"
+ "versionCode": 22,
+ "versionName": "3.8",
+ "sha256": "1f7e24e59ee8746981e64a5ca14d519cba650ddd2b1d59e3b3d3d68fdc5458f8",
+ "notes": "Поиск сур, русская транскрипция для всех сур",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.8.apk"
 }
