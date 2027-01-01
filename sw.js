@@ -1,5 +1,5 @@
 // Кэш оболочки, чтобы страница открывалась без интернета. Данные кэширует Firestore.
-const C = 'namaz-v11';
+const C = 'namaz-v12';
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'app.js', 'manifest.json', 'icon-192.png']))));
 const AC = 'namaz-audio'; // звук сур: не удаляется при обновлении
 const AH = ['everyayah.com', 'download.quranicaudio.com', 'audio.qurancdn.com'];
