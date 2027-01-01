@@ -1,7 +1,7 @@
 {
- "versionCode": 23,
- "versionName": "3.9",
- "sha256": "691495d23f11aba3a7d69f0e3ffe987dc6463657404c3ac5465dfebc5eaf25d6",
- "notes": "Новое оформление: иконка, тёмная и светлая темы (Настройки → Оформление), отсчёт до намаза, тасбих с бусинами. Суры можно скачать и слушать без интернета.",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.9.apk"
+ "versionCode": 24,
+ "versionName": "3.10",
+ "sha256": "89d2b80d1c540c4bba0402d70c98406109d03ce6b47c63cf85c73bb4ff54fa15",
+ "notes": "Мечети рядом: карта с ближайшими мечетями и маршрутом (кнопка на экране «Сегодня»).",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.10.apk"
 }
