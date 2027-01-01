@@ -1,7 +1,7 @@
 {
- "versionCode": 28,
- "versionName": "3.14",
- "sha256": "f9b8b029fe6ad9f0aba53beadf4ad6477a7e887a88372d5a32b092db51461c5b",
- "notes": "Кнопки у каждого аята: играть, пауза, стоп и повтор 1/3/7/10; повтор всей суры. Тасбих синхронизируется между устройствами, «Забыли пароль?», вход по отпечатку.",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.14.apk"
+ "versionCode": 29,
+ "versionName": "3.15",
+ "sha256": "35a8548e18bba6eb44e902b54676d4b33d21a6b52df9557a44201fe8033d8a59",
+ "notes": "Аккуратные кнопки у аятов и фраз урока: тонкие значки, повтор с числом внутри (1/3/7/10), стоп только во время звучания.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.15.apk"
 }
