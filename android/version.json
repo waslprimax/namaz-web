@@ -1,7 +1,7 @@
 {
- "versionCode": 22,
- "versionName": "3.8",
- "sha256": "1f7e24e59ee8746981e64a5ca14d519cba650ddd2b1d59e3b3d3d68fdc5458f8",
- "notes": "Поиск сур, русская транскрипция для всех сур",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.8.apk"
+ "versionCode": 23,
+ "versionName": "3.9",
+ "sha256": "691495d23f11aba3a7d69f0e3ffe987dc6463657404c3ac5465dfebc5eaf25d6",
+ "notes": "Новое оформление: иконка, тёмная и светлая темы (Настройки → Оформление), отсчёт до намаза, тасбих с бусинами. Суры можно скачать и слушать без интернета.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.9.apk"
 }
