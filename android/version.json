@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "versionName": "3.11",
- "sha256": "34261b0de1cbc9881aaf670793be13cf2559a27b21e381cb249f2aefe0bf76ad",
- "notes": "Новая спокойная иконка. На «Сегодня» текущий намаз подсвечен, прошедшие приглушены.",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.11.apk"
+ "versionCode": 28,
+ "versionName": "3.14",
+ "sha256": "f9b8b029fe6ad9f0aba53beadf4ad6477a7e887a88372d5a32b092db51461c5b",
+ "notes": "Кнопки у каждого аята: играть, пауза, стоп и повтор 1/3/7/10; повтор всей суры. Тасбих синхронизируется между устройствами, «Забыли пароль?», вход по отпечатку.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.14.apk"
 }
