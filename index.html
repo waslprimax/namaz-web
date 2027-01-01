@@ -105,7 +105,14 @@ a.btn{flex:1;display:flex;align-items:center;justify-content:center;min-height:4
 .cdb{text-align:center;background:linear-gradient(180deg,#17181B,#111114)}.cd{font-size:52px;font-weight:700;letter-spacing:1px;font-variant-numeric:tabular-nums;line-height:1.1;margin:4px 0 8px}.cd i{font-style:normal;color:var(--gold);margin:0 2px}
 .dash{display:flex;gap:6px;align-items:center;justify-content:center}.dash i{width:22px;height:6px;border-radius:3px;background:var(--line)}.dash i.on{background:var(--on)}.dash i.late{background:var(--late)}.dash i.miss,.dash i.auto{background:var(--miss)}.dash i.kaza{background:var(--kaza)}.dash i.ex{background:var(--ex)}.dash span{margin-left:8px}
 .plist{padding:6px}.prow{display:flex;align-items:center;gap:14px;width:100%;background:none;padding:6px 10px;border-radius:14px;text-align:left;min-height:62px}
-.prow.cur{background:var(--card2);box-shadow:inset 0 0 0 1px var(--gold)}.prow.cur .pn,.prow.cur .pt2{color:var(--gold);font-weight:700}
+.skyw{position:relative;display:flex;flex:none}.prow .sky{transition:filter .4s,opacity .4s}
+.prow.past .sky{filter:grayscale(.7) brightness(.45)}.prow.past .pnn,.prow.past .pt2{opacity:.42}
+.prow.up .sky{filter:saturate(.75) brightness(.78)}.prow.up .pnn,.prow.up .pt2{opacity:.75}
+.prow.cur{background:var(--card2);box-shadow:inset 0 0 0 1px var(--gold)}.prow.cur .pnn,.prow.cur .pt2{color:var(--gold);font-weight:700}
+.prow.cur .sky{filter:brightness(1.12) saturate(1.2) drop-shadow(0 0 6px rgba(255,214,120,.75)) drop-shadow(0 0 14px rgba(255,190,80,.45))}
+.prow.cur .skyw::after{content:"";position:absolute;inset:18% 12% 8%;border-radius:40% 40% 6px 6px;background:radial-gradient(ellipse at 50% 85%,rgba(255,226,150,.75),rgba(255,200,90,.25) 45%,transparent 70%);mix-blend-mode:screen;animation:glow 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}.nowt{color:var(--gold);font-weight:600}
+[data-theme=light] .prow.past .sky{filter:grayscale(.6) brightness(.8) opacity(.55)}[data-theme=light] .prow.up .sky{filter:saturate(.8) opacity(.85)}
 .pn{font-size:17px;display:flex;flex-direction:column}.pn small{font-size:12px;font-weight:400}.pt2{font-size:17px;font-variant-numeric:tabular-nums}.sky{flex:none;border-radius:2px}
 .on.sel,.ch .on.sel{background:var(--on)}
 .dayc{background:linear-gradient(160deg,#1A1B1F,#141518)}
