@@ -78,6 +78,10 @@ section{border:1px solid rgba(255,255,255,.04);box-shadow:0 6px 20px rgba(0,0,0,
 #tabs{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:0 4px;border:1px solid var(--line);border-radius:22px;background:rgba(30,31,35,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 8px 24px rgba(0,0,0,.5);max-width:620px;margin:0 auto}
 #tabs button{min-height:54px;border-top:0}#tabs .cur{color:var(--gold);font-weight:700}
 #app{padding-bottom:96px}
+.ayc{gap:5px}.ib{min-height:30px;height:30px;min-width:32px;padding:0 6px;border-radius:9px;background:var(--card2);font-size:13px;line-height:1}.ib:disabled{opacity:.35}
+.ib[data-aytog]{opacity:.45;filter:grayscale(1)}.ib[data-aytog].act{opacity:1;filter:none;background:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.repch{display:flex;gap:3px}.repch button{min-height:28px;height:28px;min-width:28px;padding:0 5px;border-radius:14px;font-size:12px;line-height:1;background:transparent;border:1px solid var(--line);color:var(--mute)}.repch button.sel{background:var(--gold);border-color:var(--gold);color:#111;font-weight:700}
+#lock{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;align-items:center;justify-content:center;text-align:center}#lock[hidden]{display:none}.lockin{display:grid;gap:12px;width:min(320px,86vw)}#lockgo{background:var(--gold);color:#111}
 #map{height:min(56vh,460px);background:var(--card2)}[data-theme=dark] #map .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}
 #map .leaflet-control-attribution{background:rgba(0,0,0,.55);color:#ddd;font-size:11px}#map .leaflet-control-attribution a{color:#E8CB84}[data-theme=light] #map .leaflet-control-attribution{background:rgba(255,255,255,.8);color:#333}[data-theme=light] #map .leaflet-control-attribution a{color:#8a5a14}
 .mqpin{display:flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:50%;background:var(--card);border:2px solid var(--gold);font-style:normal;font-size:15px;box-shadow:0 2px 6px rgba(0,0,0,.4)}.mqpin.cur{background:var(--gold);transform:scale(1.2)}
@@ -139,6 +143,7 @@ a.btn{flex:1;display:flex;align-items:center;justify-content:center;min-height:4
 </style>
 </head>
 <body>
+<div id="lock" hidden><div class="lockin"><p style="font-size:44px;margin:0">🔒</p><h1>Намаз</h1><button id="lockgo" class="wide on sel">Открыть по Face ID или отпечатку</button><button id="lockpw" class="link">Войти по паролю</button><p id="lockerr" class="mute sm"></p></div></div>
 <p id="boot" class="mute" style="text-align:center;padding-top:40vh">Загрузка…</p>
 <div id="loginbox" hidden>
   <h1>Намаз</h1>
@@ -148,6 +153,7 @@ a.btn{flex:1;display:flex;align-items:center;justify-content:center;min-height:4
     <input id="pw" type="password" autocomplete="current-password" placeholder="Пароль (не меньше 6 символов)" required minlength="6">
     <button type="submit" id="signin" class="on sel">Войти</button>
     <button type="submit" id="create">Создать аккаунт</button>
+    <button type="button" id="forgot" class="link sm" style="justify-self:start">Забыли пароль?</button>
     <p id="lerr" class="mute sm"></p>
   </form>
   <p class="mute sm" style="margin-top:24px">На iPhone: откройте эту страницу в Safari, нажмите «Поделиться» и «На экран Домой».</p>
