@@ -1,7 +1,7 @@
 {
- "versionCode": 24,
- "versionName": "3.10",
- "sha256": "89d2b80d1c540c4bba0402d70c98406109d03ce6b47c63cf85c73bb4ff54fa15",
- "notes": "Мечети рядом: карта с ближайшими мечетями и маршрутом (кнопка на экране «Сегодня»).",
- "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.10.apk"
+ "versionCode": 25,
+ "versionName": "3.11",
+ "sha256": "34261b0de1cbc9881aaf670793be13cf2559a27b21e381cb249f2aefe0bf76ad",
+ "notes": "Новая спокойная иконка. На «Сегодня» текущий намаз подсвечен, прошедшие приглушены.",
+ "url": "https://waslprimax.github.io/namaz-web/android/Namaz-3.11.apk"
 }
